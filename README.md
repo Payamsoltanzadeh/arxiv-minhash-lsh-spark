@@ -1,4 +1,4 @@
-# arXiv Near-Duplicate Detection — MinHash + LSH (PySpark)
+# Project 1: Finding Similar Items — arXiv Near-Duplicate Detection (MinHash + LSH + PySpark)
 Algorithms for Massive Data — MSc Data Science for Economics, Università degli Studi di Milano
 
 ## What's here
